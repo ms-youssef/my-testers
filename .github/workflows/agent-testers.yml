@@ -559,3 +559,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "results-${{ matrix.persona }}", path: results.enc/, retention-days: 14 }
+# registered in this repo
